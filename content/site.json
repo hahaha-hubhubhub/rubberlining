@@ -1,0 +1,95 @@
+{
+  "name": "Cangzhou Haohe Pipeline Co., Ltd.",
+  "title": "Rubber Lining Products | Cangzhou Haohe Pipeline",
+  "description": "Rubber-lined anti-corrosion pipeline products and projects",
+  "contact": {
+    "phone": "+86 18632729959",
+    "tel": "18632729959",
+    "email": "rubberlining.cn@gmail.com",
+    "address": "Yanshan County, Cangzhou City, Hebei Province, China",
+    "whatsapp": "+8618632729959",
+    "qq": "1611785975"
+  },
+  "navigation": [
+    {
+      "label": "HOME",
+      "path": "/"
+    },
+    {
+      "label": "ABOUT",
+      "path": "/about"
+    },
+    {
+      "label": "PRODUCTS",
+      "path": "/products"
+    },
+    {
+      "label": "CASES",
+      "path": "/cases"
+    },
+    {
+      "label": "CONTACT",
+      "path": "/contact"
+    }
+  ],
+  "stats": {
+    "products": 8,
+    "cases": 4,
+    "pages": 52
+  },
+  "hero": {
+    "slides": [
+      {
+        "image": "/images/upload/image/20250324/1742823513719460.jpg",
+        "alt": "Rubber lined pipeline installation"
+      },
+      {
+        "image": "/images/upload/image/20250324/1742822339383576.jpg",
+        "alt": "Industrial rubber lining solutions"
+      }
+    ],
+    "title": "Rubber Lining & Anti-Corrosion Solutions",
+    "subtitle": "Cangzhou Haohe Pipeline Co., Ltd. — quality rubber-lined pipelines, fittings and projects for global industries."
+  },
+  "valueProps": [
+    {
+      "icon": "/images/brand/b1.png",
+      "title": "Performance-Price Ratio",
+      "description": "We are committed to finding the golden balance between quality and price for you."
+    },
+    {
+      "icon": "/images/brand/b2.png",
+      "title": "Process Technology",
+      "description": "The integration of technology and innovation is a manifestation of quality and responsibility."
+    },
+    {
+      "icon": "/images/brand/b3.png",
+      "title": "Packing for Shipment",
+      "description": "Sturdy packaging of goods prevents damage during transportation."
+    },
+    {
+      "icon": "/images/brand/b4.png",
+      "title": "Post-Sales Service",
+      "description": "We provide high-quality and comprehensive after-sales service to ensure customer satisfaction."
+    }
+  ],
+  "about": {
+    "image": "/images/brand/about.jpg",
+    "summary": "Cangzhou Haohe Pipeline Co., Ltd. has always adhered to strict technology, precise formula, standardized operation and sound quality assurance system, and managed a series of rubber-lined anti-corrosion products and anti-corrosion projects with high quality.",
+    "body": [
+      "The company's products are widely used in chemical industry, water treatment, environmental protection, light industry, thermoelectric, medical treatment, electronics, textile, petroleum, mining and other industries.",
+      "Anti-corrosion of rubber linings of steel pipelines and storage tanks: natural hard rubber, soft rubber, butyl rubber, chloroprene rubber, food-grade rubber, EPDM, nitrile rubber and more.",
+      "Steel lined polyurethane pipeline.",
+      "Plastic lining (PO/PE/PP/F4/F46) for steel structure equipment, pipes, tees and elbows.",
+      "Spray polyurea elastomer and spray aluminum for corrosion protection."
+    ],
+    "applications": [
+      "Chemical industry",
+      "Water treatment",
+      "Environmental protection",
+      "Mining",
+      "Power generation",
+      "Petroleum"
+    ]
+  }
+}

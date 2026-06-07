@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Rubberlining Web
 
-## Getting Started
+Modern Next.js site for **Cangzhou Haohe Pipeline Co., Ltd.**
 
-First, run the development server:
+## Local development
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run migrate   # optional: refresh from ../rubberlining_mirror
+npm run dev       # http://localhost:3000
+npm run build
+npm run start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Deploy to GitHub
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+git add .
+git commit -m "Initial rubberlining Next.js site"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/rubberlining-web.git
+git push -u origin main
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Replace `YOUR_USERNAME` with your GitHub account.
 
-## Learn More
+## Deploy to Render
 
-To learn more about Next.js, take a look at the following resources:
+1. Push this repo to GitHub (see above).
+2. Open [Render Dashboard](https://dashboard.render.com/) → **New** → **Blueprint**.
+3. Connect the GitHub repo — Render reads [`render.yaml`](render.yaml) automatically.
+4. Set environment variable:
+   - `NEXT_PUBLIC_SITE_URL` = your Render URL, e.g. `https://rubberlining-web.onrender.com`
+5. Click **Apply** and wait for the first deploy (~3–5 min).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Or manually: **New Web Service** → connect repo →
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+| Setting | Value |
+|---------|--------|
+| Runtime | Node |
+| Build Command | `npm install && npm run build` |
+| Start Command | `npm start` |
+| Node version | 20 |
 
-## Deploy on Vercel
+Free tier note: the service sleeps after inactivity; first visit may take ~30s to wake.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Custom domain (optional)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+In Render → your service → **Settings** → **Custom Domains** → add `rubberlining.cn`, then update DNS at your registrar. Set `NEXT_PUBLIC_SITE_URL=https://rubberlining.cn` and redeploy.

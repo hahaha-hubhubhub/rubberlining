@@ -9,8 +9,36 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        primary: {
+          DEFAULT: "#1e3a5f",
+          foreground: "#ffffff",
+        },
+        accent: {
+          DEFAULT: "#fcc016",
+          foreground: "#1e3a5f",
+        },
+        cta: {
+          DEFAULT: "#e67e22",
+          foreground: "#ffffff",
+        },
+        surface: "#f8fafc",
+        muted: "#64748b",
+      },
+      fontFamily: {
+        sans: [
+          "Inter",
+          "Segoe UI",
+          "Roboto",
+          "Helvetica Neue",
+          "Arial",
+          "sans-serif",
+        ],
+      },
+      maxWidth: {
+        container: "1200px",
+      },
+      boxShadow: {
+        card: "0 4px 24px rgba(30, 58, 95, 0.08)",
       },
     },
   },
